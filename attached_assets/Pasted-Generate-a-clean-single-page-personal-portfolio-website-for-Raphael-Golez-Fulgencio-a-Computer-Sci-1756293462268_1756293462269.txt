@@ -1,0 +1,41 @@
+Generate a clean, single-page personal portfolio website for Raphael Golez Fulgencio, a Computer Science graduate. It should have the following sections:
+Header with my name, contact info, and tagline.
+RAPHAEL GOLEZ FULGENCIO
+09452344012 | 09630636824
+(With a profile picture to be uploaded)
+fulgencioraphaelgolez@gmail.com | rafarawayfulgencio@gmail.com 
+ILOILO CITY, PHILIPPINES
+About Me:
+Computer Science graduate with experience in freelance web development, office technical support, and graphic design. Currently enhancing programming and project management skills to reenter the tech industry, with a passion for delivering efficient and creative IT solutions.
+
+
+Projects (with links to WordPress/Replit/React.js websites I built).
+https://pacificdivers-ph.com/
+https://summitlrsd.com/
+https://about-dr-dan.vercel.app/
+https://dev.azucarcanela.com/
+SKILLS
+Programming: Java, Python, MySQL, SQLite
+Web Development: HTML, CSS, WordPress, Replit
+UI/UX & Design: Figma, Motiff, Photoshop, Illustrator, Canva
+Development Tools: Git/GitHub, VS Code
+Soft Skills: Problem-solving, Collaboration, Attention to Detail, Adaptability
+EDUCATION
+Iloilo Science and Technology University (2018 – 2022)
+Bachelor of Science in Computer Science
+●   	Member, Google Developer Student Clubs (GDSC)
+●                 Technical and Vocational Education and Training (TVET-SEAMO) Universitas Negeri Surabaya (UNESA) (Exchange Program, SEAMO-TVET)
+
+St. Vincent Ferrer Seminary (2016-2018)
+General Academic Strand and Seminary Formation
+
+CERTIFICATIONS & Ongoing Learning
+Technical Education and Skills Development Authority (2025)
+·        Microsoft Azure AI
+University of the Philippines – Massive Open University Distance Learning (2025)
+Undergoing Courses on:  
+•        QA in Open Distance Learning
+•        Project Management
+•        AI Essentials: Theory and Practice 
+
+ Use modern responsive design with simple CSS, easy to read on desktop and mobile. Keep it minimalist with white background, dark text, and a highlight color (blue)."
