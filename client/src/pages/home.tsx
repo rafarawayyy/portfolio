@@ -114,7 +114,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <div className="font-bold text-xl text-foreground">
-              Raphael Golez Fulgencio
+              Rafaraway
             </div>
             <div className="hidden md:flex space-x-8">
               <a href="#about" className="text-muted-foreground hover:text-primary transition-colors duration-300" data-testid="link-about">About</a>

@@ -21,6 +21,7 @@ A clean, responsive single-page portfolio website for Raphael Golez Fulgencio sh
 - Created portfolio website with profile picture integration
 - Updated About Me section to reflect IT/Technical Support professional background
 - Simplified footer as requested
+- Changed navbar branding from "Raphael Golez Fulgencio" to "Rafaraway" for unique signature
 
 ## Key Features
 - Responsive design for desktop and mobile
